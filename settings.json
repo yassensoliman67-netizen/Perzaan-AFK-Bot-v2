@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "swordsmp2.mcsh.gg",
-    "port": 75375,
+    "port": 25565,
     "version": "1.21.11"
   },
   "position": {
