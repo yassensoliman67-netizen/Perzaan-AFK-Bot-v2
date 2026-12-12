@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SmpBot",
+    "username": "LordBot",
     "password": "",
     "type": "offline"
   },
   "server": {
     "ip": "lordsmps1.hostserv.xyz",
-    "port": 25565,
+    "port": 3791,
     "version": "1.21.11"
   },
   "position": {
